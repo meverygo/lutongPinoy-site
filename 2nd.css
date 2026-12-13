@@ -109,6 +109,7 @@ nav a:hover {
 
 .recipe-card:hover {
     transform: translateY(-5px);
+    color: rgb(20, 20, 20);
 }
 
 .recipe-card img {
