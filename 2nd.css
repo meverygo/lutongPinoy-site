@@ -12,12 +12,7 @@ body {
 
 
 header {
-    background: #2e5939;
-    color: white;
-    padding: 20px 8%;
     display: none;
-    justify-content: space-between;
-    align-items: center;
 }
 
 header h1 {
@@ -38,18 +33,20 @@ nav a:hover {
     width: 100%;
     height: 100vh;
     min-height: 100vh;
+    box-sizing: border-box;
 
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
     align-items: center;
+    gap: 10px;
 
     text-align: center;
-    padding: 100px 20px 20px;
+    padding: 35vh 20px 20px;
 
     background: linear-gradient(
-        rgba(0, 0, 0, .5),
-        rgba(0, 0, 0, .5)
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)
     ), url("https://makeyourasia.com/images/discover-asia/1200x630_tagz/philippines/filipino-cuisine.jpg");
 
     background-size: cover;
@@ -57,6 +54,18 @@ nav a:hover {
     background-repeat: no-repeat;
 
     color: white;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin: 0 0 10px;
+}
+
+
+.hero p {
+    font-size: 18px;
+    margin: 0 0 15px;
+    max-width: 700px;
 }
 
 .btn {
