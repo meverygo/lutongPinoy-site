@@ -120,6 +120,7 @@ nav a:hover {
 
 .recipe-card h3 {
     margin: 15px;
+    color: rgb(9, 9, 9);
 }
 
 .recipe-card p {
