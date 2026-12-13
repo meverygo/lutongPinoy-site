@@ -34,17 +34,27 @@ nav a:hover {
     color: #ffd166;
 }
 
-
 .hero {
+    width: 100%;
+    min-height: calc(100vh - 65px);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+
     text-align: center;
-    padding: 100px 20px;
+    padding: 100px 20px 20px;
+
     background: linear-gradient(
-        rgba(0,0,0,.5),
-        rgba(0,0,0,.5)
+        rgba(0, 0, 0, .5),
+        rgba(0, 0, 0, .5)
     ), url("https://makeyourasia.com/images/discover-asia/1200x630_tagz/philippines/filipino-cuisine.jpg");
 
     background-size: cover;
     background-position: center;
+    background-repeat: no-repeat;
+
     color: white;
 }
 
@@ -54,6 +64,7 @@ nav a:hover {
 }
 
 .hero p {
+    font-size: 16px;
     margin-bottom: 25px;
 }
 
