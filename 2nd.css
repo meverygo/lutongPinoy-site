@@ -10,7 +10,7 @@ body {
     color: #333;
 }
 
-/* HEADER */
+
 header {
     background: #2e5939;
     color: white;
@@ -70,7 +70,7 @@ nav a:hover {
 .recipes {
     padding: 50px 8%;
     text-align: center;
-    color: #070707;
+    color: #f8f5f5;
 }
 
 .recipes h2 {
